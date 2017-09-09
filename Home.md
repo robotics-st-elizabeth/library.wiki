@@ -10,9 +10,9 @@ Anikót már jól ismeritek.
 
 ### Légrádi Gábor
 
-![alt text](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAosAAAAJGM0ZjE3ZGUzLTVkMmEtNDllNi1hMjc3LWEzZmQzZTFlMjdmZg.jpg "Légrádi Gábor")
-
 __Szakkörvezető__
+
+![alt text](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAosAAAAJGM0ZjE3ZGUzLTVkMmEtNDllNi1hMjc3LWEzZmQzZTFlMjdmZg.jpg "Légrádi Gábor")
 
 Szeretnék röviden bemutatkozni. A szakmai életrajzomat tömören tartalmazza a [LinkedIn oldalam](https://www.linkedin.com/in/gabor-legradi-13751245/ "Légrádi Gábor LinkedIn oldala"). Ahogy itt is látható, pályámat egyetemi oktatóként kezdtem a Műegyetem Nukleáris Technikai Intézetében. Az akadémiát elhagyva a magyar KKV szektorban dolgoztam élvonalbeli high-tech cégeknél mint fejlesztő és projektvezető. Az iparban megszerezvén az obsitos levelemet vállalkozónak csaptam fel. Jelenleg főleg mesterséges intelligencia megoldásokat készítünk a megrendelőinknek, de vállalunk oktatást és tanácsadást is. Partnereink közütt megtalálható a Google is, de én magam főleg az autóiparnak dolgozom. A Furukawa Electric japán óriáscég a fő megrendelőm, de dolgozom az Audi Hungáriának is.
 
