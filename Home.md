@@ -18,7 +18,7 @@ A szakmai életrajzomat tömören tartalmazza a [LinkedIn oldalam](https://www.l
 
 Nagyon szeretnék visszatérni az oktatásba. Egyetemi oktatóként is van ezen a területen múltam, de ezen felül 8 évig dolgoztam telenként mint síoktató - egyetemi dolgozóként ezt megtehettem. Síoktatóként tanítottam óvodásokat, általános iskolásokat és középiskolásokat is a felnőttek mellett.
 
-Sok mindennel foglalkozom és nagyon élvezem az életet. A sok szakmai plusz mellett egy kicsit ezt a szemléletet is segíthetem kialakítani a kezünk alá kerülő fiatalokban.
+Sok mindennel foglalkozom és nagyon élvezem az életet. A technikai tudás mellett egy kicsit ezt a szemléletet is segíthetem átadni a kezünk alá kerülő fiataloknak.
 
 ## Koncepcióterv
 
