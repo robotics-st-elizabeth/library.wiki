@@ -2,7 +2,7 @@
 
 ## Hídvégi Anikó, informatikus tanár
 
-Anikót már jól ismeritek, így őt nem mutatom be nektek.
+Anikót már jól ismeritek.
 
 ## Légrádi Gábor, szakkörvezető
 
@@ -13,3 +13,5 @@ Anikót már jól ismeritek, így őt nem mutatom be nektek.
 Welcome to the robotika-szent-erzsebet wiki!
 
 https://dev.folyam.info/2013/03/01/csapatmunka-github-segitsegevel/
+
+https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links
