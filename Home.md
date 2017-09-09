@@ -1,18 +1,22 @@
 # Bemutatkozás
 
-## Hídvégi Anikó
-### Informatikus tanár
+## Oktatók
+
+### Hídvégi Anikó
+
+__Informatikus tanár__
 
 Anikót már jól ismeritek.
 
-## Légrádi Gábor
-### Szakkörvezető
+### Légrádi Gábor
+
+__Szakkörvezető__
 
 
-# Koncepcióterv
+## Koncepcióterv
 
 
-Welcome to the robotika-szent-erzsebet wiki!
+
 
 https://dev.folyam.info/2013/03/01/csapatmunka-github-segitsegevel/
 
