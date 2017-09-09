@@ -10,7 +10,7 @@ Anikót már jól ismeritek.
 
 ### Légrádi Gábor
 
-![alt text](https://www.google.hu/imgres?imgurl=https%3A%2F%2Fmedia.licdn.com%2Fmpr%2Fmpr%2Fshrinknp_200_200%2FAAEAAQAAAAAAAAosAAAAJGM0ZjE3ZGUzLTVkMmEtNDllNi1hMjc3LWEzZmQzZTFlMjdmZg.jpg&imgrefurl=https%3A%2F%2Fhu.linkedin.com%2Fin%2Fgabor-legradi-13751245&docid=RS52SE_w14eqEM&tbnid=iiz41wjDM1lIYM%3A&vet=10ahUKEwjy8_6YppjWAhUGQJoKHfJWASIQMwhGKBcwFw..i&w=187&h=187&bih=773&biw=1484&q=l%C3%A9gr%C3%A1di%20g%C3%A1bor&ved=0ahUKEwjy8_6YppjWAhUGQJoKHfJWASIQMwhGKBcwFw&iact=mrc&uact=8)
+![alt text](https://media.licdn.com/mpr/mpr/shrinknp_200_200/AAEAAQAAAAAAAAosAAAAJGM0ZjE3ZGUzLTVkMmEtNDllNi1hMjc3LWEzZmQzZTFlMjdmZg.jpg "Légrádi Gábor")
 
 __Szakkörvezető__
 
