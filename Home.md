@@ -22,9 +22,12 @@ Sok mindennel foglalkozom és nagyon élvezem az életet. A sok szakmai plusz me
 
 ## Koncepcióterv
 
+https://sites.google.com/site/ev3python/
 
+https://www.dexterindustries.com/brickpi/
 
+http://www.ev3dev.org
+http://www.beein.cz/en/idea/pc/lego-ev3-python
 
-https://dev.folyam.info/2013/03/01/csapatmunka-github-segitsegevel/
+https://www.dexterindustries.com/projects/brickpi3-balancebot-raspberry-pi-balancing-robot/
 
-https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links
