@@ -1,10 +1,12 @@
 # Bemutatkozás
 
-## Hídvégi Anikó, informatikus tanár
+## Hídvégi Anikó
+### Informatikus tanár
 
 Anikót már jól ismeritek.
 
-## Légrádi Gábor, szakkörvezető
+## Légrádi Gábor
+### Szakkörvezető
 
 
 # Koncepcióterv
