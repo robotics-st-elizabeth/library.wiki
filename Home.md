@@ -12,7 +12,7 @@ Anikót már jól ismeritek.
 
 __Szakkörvezető__
 
-Szeretnék röviden bemutatkozni. A szakmai életrajzomat tömören tartalmazza a [LinkedIn oldalam "Légrádi Gábor LinkedIn oldala"](https://www.linkedin.com/in/gabor-legradi-13751245/).
+Szeretnék röviden bemutatkozni. A szakmai életrajzomat tömören tartalmazza a [LinkedIn oldalam](https://www.linkedin.com/in/gabor-legradi-13751245/ "Légrádi Gábor LinkedIn oldala").
 
 ## Koncepcióterv
 
