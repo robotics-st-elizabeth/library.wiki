@@ -29,7 +29,8 @@ A PPKE ITK Esztergomba telepít egy robotika labort. Hosszabb távon a szakkörn
 ### National Instruments, Mentor Program
 
 A NI Mentor Programja keretében az iskola számos eszközt és oktatási tematikát nyert. A pályázat keretében megkapható eszközök:
-* A LEGO programozható robot készlete: [LEGO Mindstorms EV3](https://www.lego.com/en-us/mindstorms/products/mindstorms-ev3-31313 "Hivatalos LEGO Mindstorms oldal") 
+* A LEGO programozható robot készlete: [LEGO Mindstorms EV3](https://www.lego.com/en-us/mindstorms/products/mindstorms-ev3-31313 "Hivatalos LEGO Mindstorms oldal").
+* 
 
 ## Koncepcióterv
 
