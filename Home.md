@@ -38,7 +38,7 @@ A NI Mentor Programja keretében az iskola számos eszközt és oktatási temati
 
 Az egyetemeken az elméleti alapozás végtelen hosszú alagútjának végén halványan dering a későbbi gyakorlati alkalmazás. Meggyőződésem, hogy hatalmas motivációt adhatunk a diákoknak, ha már a legelején megmutatjuk nekik, hogy mire lesz mindez jó a végén. Ha egy diákcsoporttal összeállítunk egy robotot, amit például mesterséges intelligencia alkalmazásokkal vezérelünk, és látják, hogy ez tényleg működik... Ezek a diákok jó eséllyel elkezdik más szemmel nézni a matematikát is. Mivel a neurális hálók készítéséhez nagy matematikai apparátusra lesz majd egyszer szükségük - ahogy ezt majd jó alaposan az elméjükbe véssük.
 
-Nagyon fontos azt is látni, hogy ezen a területen azok válnak be, akik beleszeretnek. Ennek kulcsa viszont a játék. Mindig is vallottam, hogy én gyerekkorom óta LEGO-zok, csak most már nem LEGO-val. Úgy gondolom jó útravalót kap, aki erre ráérez.
+Nagyon fontos azt is látni, hogy ezen a területen azok válnak be, akik beleszeretnek. Ennek kulcsa viszont a játék. Mindig is vallottam, hogy én gyerekkorom óta LEGO-zok, csak most már nem LEGO-val. Úgy gondolom jó útravalót kap, aki erre ráérez. Úgyhogy játszani fogunk. Egyre komolyabban, de játszani.
 
 ### Távlati célok
 
