@@ -60,5 +60,9 @@ Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként haszn
 
 ### Kedvcsináló
 
-https://www.dexterindustries.com/projects/brickpi3-balancebot-raspberry-pi-balancing-robot/
+LEGO Mindstorms, BrickPi, Python és mesterséges intelligencia egyben: Klikk a linkre és https://www.dexterindustries.com/projects/brickpi3-balancebot-raspberry-pi-balancing-robot/
 
+
+https://www.youtube.com/watch?v=Ca7OUxT8g2o
+
+[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Ca7OUxT8g2o/0.jpg)](https://www.youtube.com/watch?v=Ca7OUxT8g2o)
