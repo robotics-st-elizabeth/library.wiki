@@ -44,11 +44,16 @@ Nagyon fontos azt is látni, hogy ezen a területen azok válnak be, akik belesz
 
 A cél az, hogy a gyerek-játék világából a felnőttek játékának világába átvezessük a diákokat. A technikai eszközöket úgy választottuk ki, hogy a LEGO-játék és a gyerekek számára fejlesztett ikon alapú programozás világából szép lassan megérkezzünk az ipari eszközök alkalmazásához. Ezt lejjebb fejtjük ki részletesebben.
 
-Alapvetően projektekben gondolkodunk. Eleinte egyszerű projekteket csinálunk; végigcsináljuk a kapott oktatási anyagokban található feladatok egy részét. Később viszont reményeink szerint a szakkör saját magának talál komoly, nagy kihívást jelentő feladatokat. Ekkor már differenciáltan dolgozunk, lesz aki a GitHub-ot tartja karban, más a mechanikával foglalkozik elsősorban, aki ügyesen programozik az lesz a szoftverfejlesztő, lesz IT szakemberünk és így tovább. A profik eszközeit használva menedzseljük projektjeinket és különösen odafigyelünk majd a dokumentációra. Egy idő után ez angol nyelven lesz.
+Alapvetően projektekben gondolkodunk. Eleinte egyszerű projekteket csinálunk; végigcsináljuk a kapott oktatási anyagokban található feladatok egy részét. Később viszont, reményeink szerint, a szakkör saját magának talál komoly, nagy kihívást jelentő feladatokat. Ekkor már differenciáltan dolgozunk, lesz aki a GitHub-ot tartja karban, más a mechanikával foglalkozik elsősorban, aki ügyesen programozik az lesz a szoftverfejlesztő, lesz IT szakemberünk és így tovább. A profik eszközeit használva menedzseljük projektjeinket és különösen odafigyelünk majd a dokumentációra. Egy idő után ez angol nyelven lesz.
 
 Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként használjuk majd az Internetet, viszont ha már lesz mivel büszkélkednünk, akkor felvesszük a kapcsolatot más hasonló csoportokkal is. És ezzel a diákok el is kezdik kialakítani globális szakmai kapcsolatrendszerüket.
 
 ### Technikai eszközök
+
+* A szakkört tehát LEGO Mindstorms EV3 készletekkel és LabView Mindstorms szoftverekkel kezdjük. Ezek nagyon könnyen tanulható eszközök, gyors sikerélményt biztosítanak.
+
+* Az EV3 - ami a tulajdonképpeni agy - programozható Python nyelven is. A Python az egyik legnépszerűbb nyelv a fejlesztők körében. A mesterséges intelligencia világában már ez a fő nyelv. Ehhez a szükséges eszközök: [ev3dev](http://www.ev3dev.org/) és [ev3python](https://sites.google.com/site/ev3python/)
+
 
 https://sites.google.com/site/ev3python/
 
