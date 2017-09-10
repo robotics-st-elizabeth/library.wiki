@@ -28,7 +28,7 @@ A PPKE ITK Esztergomba telepít egy robotika labort. Hosszabb távon a szakkörn
 
 ### National Instruments, Mentor Program
 
-A NI Mentor Programja keretében az iskola számos eszközt és oktatási tematikát nyert. A pályázat keretében megkapható eszközök:
+A NI Mentor Programja keretében az iskola számos eszközt és oktatási tematikát nyert. A pályázat keretében elnyert eszközök, amit felhasználunk:
 * [LEGO Mindstorms EV3](https://www.lego.com/en-us/mindstorms/products/mindstorms-ev3-31313 "Hivatalos LEGO Mindstorms oldal"): A LEGO programozható robot készlete. 
 * [LabView Mindstorms](https://www.youtube.com/watch?v=Jc7FuMJGy-E "Hivatalos Youtube videó a LabView Mindstormsról"): Ikon alapú programozási környezet direkt a LEGO Mindstormshoz kifejlesztve.
 
@@ -36,7 +36,7 @@ A NI Mentor Programja keretében az iskola számos eszközt és oktatási temati
 
 ### Vízió - Légrádi Gábor személyes gondolatai
 
-Jól emlékszem, hogy az egyetemen az elméleti alapozás végtelen hosszú alagútjának végén milyen halványan dering a későbbi gyakorlati alkalmazás módja és miértje. Meggyőződésem, hogy hatalmas motivációt adhatunk a diákoknak, ha már a legelején megmutatjuk nekik, hogy mire lesz jó a végén mindaz, amit tanulnak. Ha egy diákcsoporttal összeállítunk egy robotot, amit például mesterséges intelligencia alkalmazásokkal vezérelünk, és látják, hogy ez tényleg működik... Ezek a diákok jó eséllyel elkezdik más szemmel nézni a matematikát is. Mivel a neurális hálók készítéséhez nagy matematikai apparátusra lesz majd egyszer szükségük - ahogy ezt majd jó alaposan az elméjükbe véssük.
+Jól emlékszem, hogy az egyetemen az elméleti alapozás végtelen hosszú alagútjának végén milyen halványan dereng a későbbi gyakorlati alkalmazás módja és miértje. Meggyőződésem, hogy hatalmas motivációt adhatunk a diákoknak, ha már a legelején megmutatjuk nekik, hogy mire lesz jó a végén mindaz, amit tanulnak. Ha egy diákcsoporttal összeállítunk egy robotot, amit például mesterséges intelligencia alkalmazásokkal vezérelünk, és látják, hogy ez tényleg működik... Ezek a diákok jó eséllyel elkezdik más szemmel nézni a matematikát is. Mivel a neurális hálók készítéséhez nagy matematikai apparátusra lesz majd egyszer szükségük - ahogy ezt majd jó alaposan az elméjükbe véssük.
 
 Nagyon fontos azt is látni, hogy ezen a területen azok válnak be, akik beleszeretnek. Ennek kulcsa viszont a játék. Mindig is vallottam, hogy én gyerekkorom óta LEGO-zok, csak most már nem LEGO-val. Úgy gondolom jó útravalót kap, aki erre ráérez. Úgyhogy játszani fogunk. Egyre komolyabban, de játszani.
 
@@ -44,7 +44,7 @@ Nagyon fontos azt is látni, hogy ezen a területen azok válnak be, akik belesz
 
 A cél az, hogy a gyerek-játék világából a felnőttek játékának világába átvezessük a diákokat. A technikai eszközöket úgy választottuk ki, hogy a LEGO-játék és a gyerekek számára fejlesztett ikon alapú programozás világából szép lassan megérkezzünk az ipari eszközök alkalmazásához. Ezt lejjebb fejtjük ki részletesebben.
 
-Alapvetően projektekben gondolkodunk. Eleinte egyszerű projekteket csinálunk; végigcsináljuk a kapott oktatási anyagokban található feladatok egy részét. Később viszont, reményeink szerint, a szakkör saját magának talál komoly, nagy kihívást jelentő feladatokat. Ekkor már differenciáltan dolgozunk, lesz aki a GitHub-ot tartja karban, más a mechanikával foglalkozik elsősorban, aki ügyesen programozik az lesz a szoftverfejlesztő, lesz IT szakemberünk és így tovább. A profik eszközeit használva menedzseljük projektjeinket és különösen odafigyelünk majd a dokumentációra. Egy idő után ez angol nyelven lesz.
+Alapvetően projektekben gondolkodunk. Eleinte egyszerű projekteket csinálunk; végigcsináljuk a kapott oktatási anyagokban található feladatok egy részét. Később viszont, reményeink szerint, a szakkör saját magának talál komoly, nagy kihívást jelentő feladatokat. Ekkor már differenciáltan dolgozunk, lesz, aki a GitHub-ot tartja karban, más a mechanikával foglalkozik elsősorban, aki ügyesen programozik, az lesz a szoftverfejlesztő, lesz IT szakemberünk és így tovább. A profik eszközeit használva menedzseljük projektjeinket és különösen odafigyelünk majd a dokumentációra. Egy idő után ez angol nyelven lesz.
 
 Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként használjuk majd az Internetet, viszont ha már lesz mivel büszkélkednünk, akkor felvesszük a kapcsolatot más hasonló csoportokkal is. És ezzel a diákok el is kezdik kialakítani globális szakmai kapcsolatrendszerüket.
 
@@ -54,7 +54,7 @@ Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként haszn
 
 * Az EV3 - ami a LEGO Mindstorms tulajdonképpeni agya - programozható __Python__ nyelven is. A Python az egyik legnépszerűbb nyelv a fejlesztők körében. A mesterséges intelligencia világában már ez a fő programozási nyelv. Nagyon könnyen tanulható és érthető nyelv, amivel nagyon könnyű prototípusokat készíteni. A Python és az EV3 házasításához szükséges eszközök: [ev3dev](http://www.ev3dev.org/) és [ev3python](https://sites.google.com/site/ev3python/)
 
-* Az EV3-nál lényegesen nagyobb teljesítményre képesek a [__Raspberry Pi__](https://en.wikipedia.org/wiki/Raspberry_Pi)-k. Ezt az eszközt eredetileg robotika oktatási célra fejlesztették, de, úgymond, túl jól sikerült, és ma már tele van vele az ipar. A Raspberry Pi egyetlen nyákból álló kis számítógép processzorral, memóriával, csatlakoztatható hozzá billentyűzet, monitor és egér. De ami ennél fontosabb: számtalan szenzor, detektor és kamera. Linux alatt tetszőlegesen programozható. A [__BrickPi__](https://www.dexterindustries.com/brickpi/) fantázianévre hallgató eszköz lehetővé teszi, hogy a LEGO mechanikákat Raspberry Pi-vel vezéreljük. A BrickPi mellé kapható Raspberry Pi-ken olyan módosított FirmWare található, ami a LEGO Mindstorms szenzorokat is tudja kezelni.
+* Az EV3-nál lényegesen nagyobb teljesítményre képesek a [__Raspberry Pi__](https://en.wikipedia.org/wiki/Raspberry_Pi)-k. Ezt az eszközt eredetileg robotika oktatási célra fejlesztették, de, úgymond, túl jól sikerült, és ma már tele van vele az ipar. A Raspberry Pi egyetlen nyomtatott áramkörből álló kis számítógép processzorral, memóriával, csatlakoztatható hozzá billentyűzet, monitor és egér. De ami ennél fontosabb: számtalan szenzor, detektor és kamera. Linux alatt tetszőlegesen programozható. A [__BrickPi__](https://www.dexterindustries.com/brickpi/) fantázianévre hallgató eszköz lehetővé teszi, hogy a LEGO mechanikákat Raspberry Pi-vel vezéreljük. A BrickPi mellé kapható Raspberry Pi-ken olyan módosított FirmWare található, ami a LEGO Mindstorms szenzorokat is tudja kezelni.
 
 * Amikor a Raspberry Pi-nket rutinosan programozzuk Python nyelven, akkor elérkezett az idő, hogy a mesterséges intelligencia alkalmazások világában kezdjünk kalandozni.
 
