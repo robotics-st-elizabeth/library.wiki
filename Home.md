@@ -34,15 +34,21 @@ A NI Mentor Programja keretében az iskola számos eszközt és oktatási temati
 
 ## Koncepcióterv
 
-### Vízió - Légrádi Gábor gondolatai
-
-Egyetemi éveim alatt sokat szenvedtem attól, hogy nem láttam a leadott elméleti anyag értelmét. Számos tárgyat feleslegesnek és értelmetlennek találtam és így csak felületesen tanultam meg. Később ezekre már nagy szükségem lett volna, és amit elmulasztottam az alapképzés során viszonylag kényelmesen megtanulni, azt munka és család mellett, éjjelenként, hétvégéken tanulom. Hozzáteszem, nagy örömmel, hiszen ez a tudás segít engem a munkámban, ami egyben a hobbim is.
+### Vízió
 
 Az egyetemeken az elméleti alapozás végtelen hosszú alagútjának végén halványan dering a későbbi gyakorlati alkalmazás. Meggyőződésem, hogy hatalmas motivációt adhatunk a diákoknak, ha már a legelején megmutatjuk nekik, hogy mire lesz mindez jó a végén. Ha egy diákcsoporttal összeállítunk egy robotot, amit például mesterséges intelligencia alkalmazásokkal vezérelünk, és látják, hogy ez tényleg működik... Ezek a diákok jó eséllyel elkezdik más szemmel nézni a matematikát is. Mivel a neurális hálók készítéséhez nagy matematikai apparátusra lesz majd egyszer szükségük - ahogy ezt majd jó alaposan az elméjükbe véssük.
 
 Nagyon fontos azt is látni, hogy ezen a területen azok válnak be, akik beleszeretnek. Ennek kulcsa viszont a játék. Mindig is vallottam, hogy én gyerekkorom óta LEGO-zok, csak most már nem LEGO-val. Úgy gondolom jó útravalót kap, aki erre ráérez.
 
+### Távlati célok
 
+A cél az, hogy a gyerek-játék világából a felnőttek játékának világába átvezessük a diákokat. A technikai eszközöket úgy választottuk ki, hogy a LEGO-játék és a gyerekek számára fejlesztett ikon alapú programozás világából szép lassan megérkezzünk az ipari eszközök alkalmazásához. Ezt lejjebb fejtjük ki részletesebben.
+
+Alapvetően projektekben gondolkodunk. Eleinte egyszerű projekteket csinálunk; végigcsináljuk a kapott oktatási anyagokban található feladatok egy részét. Később viszont reményeink szerint a szakkör saját magának talál komoly, nagy kihívást jelentő feladatokat. Ekkor már differenciáltan dolgozunk, lesz aki a GitHub-ot tartja karban, más a mechanikával foglalkozik elsősorban, aki ügyesen programozik az lesz a szoftverfejlesztő, lesz IT szakemberünk és így tovább. A profik eszközeit használva menedzseljük projektjeinket és különösen odafigyelünk majd a dokumentációra. Egy idő után ez angol nyelven lesz.
+
+Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként használjuk majd az Internetet, viszont ha már lesz mivel büszkélkednünk, akkor felvesszük a kapcsolatot más hasonló csoportokkal is. És ezzel a diákok el is kezdik kialakítani globális szakmai kapcsolatrendszerüket.
+
+### Technikai eszközök
 
 https://sites.google.com/site/ev3python/
 
