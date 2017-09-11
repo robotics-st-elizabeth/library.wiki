@@ -67,3 +67,6 @@ Csapatunk, a Global Scenarios oktatásra használt önvezető kisautója:
 LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben:
 
 [![LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben](http://img.youtube.com/vi/Ca7OUxT8g2o/0.jpg)](https://www.youtube.com/watch?v=Ca7OUxT8g2o)
+
+Rubik-kocka kirako robot:
+[![Rubik-kocka kirako robot:](http://img.youtube.com/vi/dreTvumjNyw/0.jpg)](https://www.youtube.com/watch?v=dreTvumjNyw)
