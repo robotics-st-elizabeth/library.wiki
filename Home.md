@@ -65,4 +65,4 @@ LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben:
 [![LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben](http://img.youtube.com/vi/Ca7OUxT8g2o/0.jpg)](https://www.youtube.com/watch?v=Ca7OUxT8g2o)
 
 Csapatunk, a Global Scenarios oktatásra használt önvezető kisautója:
-![Csapatunk, a Global Scenarios oktatásra használt önvezető kisautója](https://github.com/robotics-st-elizabeth/library/Scenarios_v3.0_autonomous_driving_1st_test.gif)
+![Csapatunk, a Global Scenarios oktatásra használt önvezető kisautója](https://github.com/robotics-st-elizabeth/library/blob/master/Scenarios_v3.0_autonomous_driving_1st_test.gif)
