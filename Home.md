@@ -60,6 +60,6 @@ Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként haszn
 
 ### Kedvcsináló
 
-LEGO Mindstorms, BrickPi, Python és mesterséges intelligencia egyben:
+LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben:
 
 [![LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben](http://img.youtube.com/vi/Ca7OUxT8g2o/0.jpg)](https://www.youtube.com/watch?v=Ca7OUxT8g2o)
