@@ -2,7 +2,7 @@
 
 ## Oktatók
 
-### Hídvégi Anikó
+### Hidvégi Anikó
 
 __Informatikus tanár__
 
