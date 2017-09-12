@@ -70,7 +70,7 @@ LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben:
 
 Rubik-kocka kirakó robot:
 
-[![Rubik-kocka kirako robot](http://img.youtube.com/vi/B2QUI1gIUS4/0.jpg)](https://www.youtube.com/watch?v=B2QUI1gIUS4)
+[![Rubik-kocka kirako robot](http://img.youtube.com/vi/ff7UXMzGDK0/0.jpg)](https://www.youtube.com/watch?v=ff7UXMzGDK0)
 
 Elektrotrubadúr:
 
