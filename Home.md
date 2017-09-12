@@ -60,9 +60,9 @@ Ugyanis ki kell menni a Világhálóra. A legelejétől fogva forrásként haszn
 
 ### Kedvcsináló
 
-Csapatunk, a Global Scenarios oktatásra használt önvezető kisautója:
+Vállalkozó csapatunk, a [Global Scenarios](http://www.scenarios.global/ "A Global Scenarios oldala") oktatásra használt önvezető kisautója:
 
-![Csapatunk, a Global Scenarios oktatásra használt önvezető kisautója](https://github.com/robotics-st-elizabeth/library/blob/master/Scenarios_v3.0_autonomous_driving_1st_test.gif)
+![Vállakozó csapatunk, a Global Scenarios oktatásra használt önvezető kisautója](https://github.com/robotics-st-elizabeth/library/blob/master/Scenarios_v3.0_autonomous_driving_1st_test.gif)
 
 LEGO Mindstorms, BrickPi, Raspberry Pi és Python egyben:
 
