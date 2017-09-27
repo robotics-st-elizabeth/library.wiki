@@ -11,7 +11,7 @@ Az anyagok zöme angolul van, ráadásul hang alakban, nem leírva. Ne ijedjetek
 
 ## Házi feladat mindenkinek:
 - Tegyétek fel magatoknak a szimulátor környezetet! A [smashingrobotics blog ezen cikkének Getting started fejezetében](https://www.smashingrobotics.com/virtual-robotics-toolkit-advanced-lego-mindstorms-simulator/) található három link mögött megtalálható programokról van szó.
-- Nézelődjetek a [LEGO Mindstorms hivatalosd oldalán](https://www.lego.com/hu-hu/mindstorms)!
+- Nézelődjetek a [LEGO Mindstorms hivatalos oldalán](https://www.lego.com/hu-hu/mindstorms)!
 - Nézegessetek Youtube videokat! Írjátok be a keresőbe, hogy _"LEGO Mindstorms"_, akkor láttok sokféle robotot. A szimulátorhoz induljatok ki az ifjú robotépítő mester videójából:
 [![Ifjú mester mesél.](http://img.youtube.com/vi/4lbf8GNflbI/0.jpg)](https://www.youtube.com/watch?v=4lbf8GNflbI)
 - Alább található egy link-sorozat, amelyek mögött meglehetősen komoly tanulóanyagok találhatóak, a Cogmation hivatalos oktatóvideói:
