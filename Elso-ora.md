@@ -27,5 +27,5 @@ Az anyagok zöme angolul van, ráadásul hang alakban, nem leírva. Ne ijedjetek
    + [Installing LDD and LDraw.](https://youtu.be/l_dLO3edIYo)
    + [LDD Tools Explained.](https://youtu.be/F0bunR-iBHU)
    + [Building a Virtual Mindstorms model.](https://youtu.be/-IaTwfQXmY0)
-   + [Generating Building Instructions using LDD](https://youtu.be/F8EgeGKwVQE)
+   + [Generating Building Instructions using LDD.](https://youtu.be/F8EgeGKwVQE)
    + [Importing your model into the VRT.](https://youtu.be/SGpRvaqtVIw)
