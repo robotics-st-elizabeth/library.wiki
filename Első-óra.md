@@ -1,6 +1,8 @@
 # Első órai jegyzet
 
-Házi feladatok kiadásával kezdem. Kérlek, tartsátok észben, hogy ez nagyon sok, ha hetek alatt emésztitek meg, az is teljesen rendben van.
+Házi feladatok kiadásával kezdem. Kérlek, tartsátok észben, hogy ez nagyon sok, ha hetek alatt emésztitek meg, az is teljesen rendben van, ha nem teljes egészében emésztitek meg, az sem gond.
+
+Az anyagok zöme angolul van, ráadásul hang alakban, nem leírva. Ne ijedjetek meg, ha nem értitek! El fog múlni... A legkönnyebb dolog szakmai nyelvet megtanulni. Adott esetben elég nézni, mit csinálnak a videón. Vagy feltehettek automatikus feliratot magyarul is, vagy éppenséggel angolul. Az utóbbit javaslom, jellemzően az angol olyan nyelv, hogy amit nem értesz anyanyelvűtől élőszóban, annak 80%-át simán megérted leírva.
 
 ## Házi feladat az osztály-adminisztrátornak (Patrik)
 
