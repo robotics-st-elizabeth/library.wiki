@@ -1,4 +1,4 @@
-
+Ezt még valójában nem kezdtem elr endesen megcsinálni. LeG
 
 
 
