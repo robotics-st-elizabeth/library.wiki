@@ -12,7 +12,18 @@ Házi feladatok kiadásával kezdem. Kérlek, tartsátok észben, hogy ez nagyon
 - Nézelődjetek a [LEGO Mindstorms hivatalosd oldalán](https://www.lego.com/hu-hu/mindstorms)!
 - Nézegessetek Youtube videokat! Írjátok be a keresőbe, hogy _"LEGO Mindstorms"_, akkor láttok sokféle robotot. A szimulátorhoz induljatok ki az ifjú robotépítő mester:
 [![Ifjú mester mesél.](http://img.youtube.com/vi/4lbf8GNflbI/0.jpg)](https://www.youtube.com/watch?v=4lbf8GNflbI)
-- Alább található három link, amelyek mögött meglehetősen komoly tanulóanyagok találhatóak:
-   + [Első oktatóanyag csomag.](https://www.virtualroboticstoolkit.com/blog/2016/03/26/tech-tip-simulator-basics/?fwd=cd&data=%7B%22emails%22%3A%7B%7D%2C%22phones%22%3A%7B%7D%2C%22first_name%22%3A%22Robotics%22%2C%22timezone%22%3A%22America%2FChicago%22%2C%22company_fix%22%3A%22%22%2C%22email%22%3A%22robotics.st.elizabeth%40gmail.com%22%2C%22last_name%22%3A%22St%20Elizabeth%22%7D)
-   + [Második oktatóanyag csomag.](https://www.virtualroboticstoolkit.com/blog/2016/03/30/tech-tip-building-your-own-virtual-lego-mindstorms-robot/?fwd=cd&data=%7B%22emails%22%3A%7B%7D%2C%22phones%22%3A%7B%7D%2C%22first_name%22%3A%22Robotics%22%2C%22timezone%22%3A%22America%2FChicago%22%2C%22company_fix%22%3A%22%22%2C%22email%22%3A%22robotics.st.elizabeth%40gmail.com%22%2C%22last_name%22%3A%22St%20Elizabeth%22%7D)
-   + [Harmadik oktatóanyag csomag.](https://www.virtualroboticstoolkit.com/blog/2016/03/30/tech-tip-building-your-own-virtual-lego-mindstorms-robot/?fwd=cd&data=%7B%22emails%22%3A%7B%7D%2C%22phones%22%3A%7B%7D%2C%22first_name%22%3A%22Robotics%22%2C%22timezone%22%3A%22America%2FChicago%22%2C%22company_fix%22%3A%22%22%2C%22email%22%3A%22robotics.st.elizabeth%40gmail.com%22%2C%22last_name%22%3A%22St%20Elizabeth%22%7D)
+- Alább található egy link-sorozat, amelyek mögött meglehetősen komoly tanulóanyagok találhatóak, a Cogmation hivatalos oktatóvideói:
+   + [Installation Video.](https://youtu.be/aHfCcYBv-9s)
+   + [Driving the robot using the keyboard keys.](https://youtu.be/GqnmbFfC7hY)
+   + [Working with Attachments.](https://youtu.be/CChNvJOhXgU)
+   + [Camera Tracking Options.](https://youtu.be/OftwwincRic)
+   + [Connecting to the Virtual Brick.](https://youtu.be/noRjs5mA7pY)
+   + [Where to get the Mindstorms programming environment?](http://www.lego.com/hu-hu/mindstorms/downloads)
+   + [Adding sensor blocks to the Home edition.](https://youtu.be/n_s-X7NQpsE?list=PLH3wHnw9b173Wl8aOdDn-NbtwTkBSKX0c )
+   + [Programming a simulated robot using EV3.](https://youtu.be/QSHHxb0LlcU?list=PLH3wHnw9b173Wl8aOdDn-NbtwTkBSKX0c)
+   + [Programming a simulated robot using NXT-G.](https://youtu.be/qXTgMjGaUdE?list=PLH3wHnw9b173Wl8aOdDn-NbtwTkBSKX0c)
+   + [Installing LDD and LDraw.](https://youtu.be/l_dLO3edIYo)
+   + [LDD Tools Explained.](https://youtu.be/F0bunR-iBHU)
+   + [Building a Virtual Mindstorms model.](https://youtu.be/-IaTwfQXmY0)
+   + [Generating Building Instructions using LDD](https://youtu.be/F8EgeGKwVQE)
+   + [Importing your model into the VRT.](https://youtu.be/SGpRvaqtVIw)
