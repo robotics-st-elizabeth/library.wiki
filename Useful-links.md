@@ -4,6 +4,10 @@ Projekt ötletek:
 
 Sumo robots: https://www.youtube.com/watch?v=suyPkO0apak
 
+Top 5 LEGO Mindstorms robots: https://www.youtube.com/watch?v=Sjix76QjtMU
+
+Buldózer (Technic LEGO): https://www.youtube.com/watch?v=lX45SpvJpbE
+
 Munkaeszközök:
 
 GitHub csapatmunka: https://dev.folyam.info/2013/03/01/csapatmunka-github-segitsegevel/
