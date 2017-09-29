@@ -1,0 +1,17 @@
+Ezt még valójában nem kezdtem el rendesen megcsinálni. LeG
+
+Projekt ötletek:
+
+Sumo robots: https://www.youtube.com/watch?v=suyPkO0apak
+
+Munkaeszközök:
+
+GitHub csapatmunka: https://dev.folyam.info/2013/03/01/csapatmunka-github-segitsegevel/
+
+MarkDown help: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links
+
+Durva tudományos, technikai anyagok:
+
+Rekurzív neurális hálók: https://distill.pub/2016/augmented-rnns/
+
+Neurális hálók és mélytanulás: http://neuralnetworksanddeeplearning.com
