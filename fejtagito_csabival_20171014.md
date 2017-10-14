@@ -18,3 +18,7 @@ sudo raspi-config -> Advanced -> VNC -> yes
 
 sudo reboot
 
+realVNCviewer dex.local:1-en elérhető a cucc.
+
+DI Software Update a Raspberry tálcájáról inditva.
+
