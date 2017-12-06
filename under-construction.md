@@ -1,3 +1,13 @@
+https://www.virtualroboticstoolkit.com/transactions/uendibago
+
+https://www.virtualroboticstoolkit.com/blog/2015/09/04/virtual-robotics-toolkit-free-software-update/
+
+https://www.virtualroboticstoolkit.com/documentation
+
+https://www.virtualroboticstoolkit.com/documentation/sections/2/articles/20
+
+
+
 # Első órai jegyzet
 
 Házi feladatok kiadásával kezdem. Kérlek, tartsátok észben, hogy ez nagyon sok, ha hetek alatt emésztitek meg, az is teljesen rendben van, ha nem teljes egészében emésztitek meg, az sem gond.
@@ -10,11 +20,7 @@ Az anyagok zöme angolul van, ráadásul hang alakban, nem leírva. Ne ijedjetek
 - Végezd el a többieknek alább kiadott házit, vagyis tedd fel az összes szoftvert magadnak. Tapasztald ki a módját, és kicsit játsszál velük.
 
 ## Házi feladat mindenkinek:
-- Tegyétek fel magatoknak a szimulátor környezetet! A [smashingrobotics blog ezen cikkének Getting started fejezetében](https://www.smashingrobotics.com/virtual-robotics-toolkit-advanced-lego-mindstorms-simulator/) található három link mögött megtalálható programokról van szó, illetve magáról a Virtual Robotic Toolkitről. Töltsétek le a [VRT installer](https://cogmation.s3.amazonaws.com/downloads/VirtualRoboticsToolkit2016.exe)t 
-
-https://www.virtualroboticstoolkit.com/transactions/uendibago
-
-a link mögül, ami 15 napos próba liszenszet fog nektek biztosítani. Mire ez lejár, veszünk majd liszenszeket.
+- Tegyétek fel magatoknak a szimulátor környezetet! A [smashingrobotics blog ezen cikkének Getting started fejezetében](https://www.smashingrobotics.com/virtual-robotics-toolkit-advanced-lego-mindstorms-simulator/) található három link mögött megtalálható programokról van szó, illetve magáról a Virtual Robotic Toolkitről. Töltsétek le a [VRT installer](https://cogmation.s3.amazonaws.com/downloads/VirtualRoboticsToolkit2016.exe)t a link mögül, ami 15 napos próba liszenszet fog nektek biztosítani. Mire ez lejár, veszünk majd liszenszeket.
 - Nézelődjetek a [LEGO Mindstorms hivatalos oldalán](https://www.lego.com/hu-hu/mindstorms)!
 - Nézegessetek Youtube videokat! Írjátok be a keresőbe, hogy _"LEGO Mindstorms"_, akkor láttok sokféle robotot. A szimulátorhoz induljatok ki az ifjú robotépítő mester videójából:
 [![Ifjú mester mesél.](http://img.youtube.com/vi/4lbf8GNflbI/0.jpg)](https://www.youtube.com/watch?v=4lbf8GNflbI)
