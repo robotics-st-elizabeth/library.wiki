@@ -32,6 +32,10 @@ http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev
 
 http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev3-line-followers-performance/
 
+BuilderDude, PID line follower: https://www.youtube.com/watch?v=AMBWV_HGYj4
+
+BuilderDude, kétszenzoros vnalkövető: https://www.youtube.com/watch?v=n3HrnskQ92E
+
 PiStorms, MindSensors:
 
 PiStorms Challenge: http://mindstormschallenges.github.io/challenge1/
