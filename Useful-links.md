@@ -36,6 +36,8 @@ BuilderDude, PID line follower: https://www.youtube.com/watch?v=AMBWV_HGYj4
 
 BuilderDude, kétszenzoros vnalkövető: https://www.youtube.com/watch?v=n3HrnskQ92E
 
+http://builderdude35.com/2017/10/19/the-optimal-color-sensor-placement-for-ev3-line-followers/
+
 PiStorms, MindSensors:
 
 PiStorms Challenge: http://mindstormschallenges.github.io/challenge1/
