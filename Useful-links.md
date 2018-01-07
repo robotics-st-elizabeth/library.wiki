@@ -29,3 +29,5 @@ PiStorms, MindSensors:
 PiStorms Challenge: http://mindstormschallenges.github.io/challenge1/
 
 PiStorms hardware: http://www.mindsensors.com/rpi-cases-and-mounts/133-frame-for-pistorms
+
+BuilderDude képfeldolgozós PiStorms robotjai: http://builderdude35.com/2016/07/30/image-recognition-with-the-polylander-and-pi-camera/
