@@ -19,3 +19,7 @@ Durva tudományos, technikai anyagok:
 Rekurzív neurális hálók: https://distill.pub/2016/augmented-rnns/
 
 Neurális hálók és mélytanulás: http://neuralnetworksanddeeplearning.com
+
+FLL cuccok:
+
+Sirius, BuilderDude FLL robotja: https://www.youtube.com/watch?v=pDxAszX-YUo&feature=youtu.be
