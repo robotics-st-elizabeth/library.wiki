@@ -6,7 +6,8 @@
 
 __Informatikus tanár__
 
-(Feltöltendő tartalommal.)
+Az informatikával 1988 óta foglalkozom. Elvégeztem az Eszterházy Károly Tanárképző Főiskola matematika-informatika szakát, az ELTE informatika egyetemi kiegészítő szakát, és az Óbudai Egyetem Cisco hálózati szakát. Tanfolyamok keretében folyamatosan képeztem magamat a programozás, képfeldolgozás, webszerkesztés területén. 5 évig tanítottam az Irinyi János Gimnáziumban Nyergesújfalun, majd az OKTÁV Üzleti Szakközépiskola informatika tanára lettem. Az OKJ-s szakmák minden területével találkoztam. Többek között tanítottam Gazdasági informatikus, Rendszergazda, Hálózati rendszerüzemeltető, Programozó, Webmester, Logisztikus, Kozmetikus, Masszőr szakon nappali, esti és hétvégi képzésben az ország egész területén. Óraadóként a Bottyán János Műszaki Szakközépiskolában is dolgoztam egy kis ideig. 2014 óta tanítok az Árpád-házi Szent Erzsébet Gimnáziumban. Képzek estis gimnazistákat és az Informatika Szaktanárok Egyesületének megbízásában tartok "digitális szakadékcsökkentő" tanfolyamokat. Az informatika újdonságai mindig is érdekeltek, nagy örömömre az idei évtől a robotikába is bepillantást kaphatok.
+
 
 ### Légrádi Gábor
 
