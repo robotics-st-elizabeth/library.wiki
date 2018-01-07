@@ -23,3 +23,9 @@ Neurális hálók és mélytanulás: http://neuralnetworksanddeeplearning.com
 FLL cuccok:
 
 Sirius, BuilderDude FLL robotja: https://www.youtube.com/watch?v=pDxAszX-YUo&feature=youtu.be
+
+PiStorms, MindSensors:
+
+PiStorms Challenge: http://mindstormschallenges.github.io/challenge1/
+
+PiStorms hardware: http://www.mindsensors.com/rpi-cases-and-mounts/133-frame-for-pistorms
