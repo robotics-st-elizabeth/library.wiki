@@ -24,6 +24,14 @@ FLL cuccok:
 
 Sirius, BuilderDude FLL robotja: https://www.youtube.com/watch?v=pDxAszX-YUo&feature=youtu.be
 
+Vonalkövetők:
+
+http://builderdude35.com/2017/11/02/how-to-acquire-the-line-for-following-fll-line-following/
+
+http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev3-line-followers-performance/
+
+http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev3-line-followers-performance/
+
 PiStorms, MindSensors:
 
 PiStorms Challenge: http://mindstormschallenges.github.io/challenge1/
