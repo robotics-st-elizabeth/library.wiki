@@ -32,6 +32,8 @@ http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev
 
 BuilderDude, Proportional Line Follower: https://www.youtube.com/watch?v=uPFfevfpMxs
 
+Másik proportional line follower: https://www.youtube.com/watch?v=ye3MhVA9Rhs
+
 BuilderDude, PID line follower: https://www.youtube.com/watch?v=AMBWV_HGYj4
 
 BuilderDude, kétszenzoros vnalkövető: https://www.youtube.com/watch?v=n3HrnskQ92E
