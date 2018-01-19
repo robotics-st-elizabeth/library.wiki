@@ -30,7 +30,7 @@ http://builderdude35.com/2017/11/02/how-to-acquire-the-line-for-following-fll-li
 
 http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev3-line-followers-performance/
 
-http://builderdude35.com/2017/10/26/will-using-raw-sensor-values-improve-your-ev3-line-followers-performance/
+BuilderDude, Proportional Line Follower: https://www.youtube.com/watch?v=uPFfevfpMxs
 
 BuilderDude, PID line follower: https://www.youtube.com/watch?v=AMBWV_HGYj4
 
