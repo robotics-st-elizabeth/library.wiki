@@ -47,3 +47,5 @@ PiStorms Challenge: http://mindstormschallenges.github.io/challenge1/
 PiStorms hardware: http://www.mindsensors.com/rpi-cases-and-mounts/133-frame-for-pistorms
 
 BuilderDude képfeldolgozós PiStorms robotjai: http://builderdude35.com/2016/07/30/image-recognition-with-the-polylander-and-pi-camera/
+
+EV3 color sensor RGB modban: https://winthropdc.wordpress.com/2017/07/21/robotics-using-the-ev3-colour-sensor-in-rgb-mode/
